@@ -9,6 +9,7 @@ using System.Diagnostics;
 
 namespace BoxNestGroup.Views
 {
+/*
     public class ListBoxMembership : List<BoxGroupMembership>
     {
 
@@ -70,4 +71,5 @@ namespace BoxNestGroup.Views
             return rtn;
         }
     }
+*/
 }
